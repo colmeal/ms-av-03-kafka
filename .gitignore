@@ -1,0 +1,15 @@
+target/
+logs/
+*.log
+HELP.md
+.mvn/wrapper/maven-wrapper.jar
+
+### IDEs ###
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.factorypath
+.DS_Store
